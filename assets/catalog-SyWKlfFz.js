@@ -1,1 +1,0 @@
-export{t as catalog}from"./catalog-B_2gXe_N.js";
