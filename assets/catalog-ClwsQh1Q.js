@@ -1,0 +1,1 @@
+export{t as catalog}from"./catalog-D3iZVGmg.js";
